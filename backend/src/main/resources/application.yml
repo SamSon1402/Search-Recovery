@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: search-recovery
+
+server:
+  port: 8082
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+
+search-recovery:
+  policy-version: recovery-2.8.4
+  auto-recovery-threshold: 0.72
